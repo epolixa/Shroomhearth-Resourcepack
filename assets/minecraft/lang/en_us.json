@@ -199,6 +199,8 @@
 	"event.shroomhearth.spores_of_peace.tooltip": "Prevents monsters from spawning",
 	"event.shroomhearth.spores_of_rushing": "Spores of Rushing",
 	"event.shroomhearth.spores_of_rushing.tooltip": "Increases random tick speed to 30",
+	"event.shroomhearth.spores_of_spookiness": "Spores of Spookiness",
+	"event.shroomhearth.spores_of_spookiness.tooltip": "???",
 	"event.shroomhearth.spores_of_strength": "Spores of Strength",
 	"event.shroomhearth.spores_of_strength.tooltip": "Applies +3 Attack Damage to all Players",
 	"event.shroomhearth.spores_of_swiftness": "Spores of Swiftness",
