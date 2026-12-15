@@ -206,6 +206,8 @@
 	"event.shroomhearth.spores_of_strength.tooltip": "Applies +3 Attack Damage to all Players",
 	"event.shroomhearth.spores_of_swiftness": "Spores of Swiftness",
 	"event.shroomhearth.spores_of_swiftness.tooltip": "Applies +20%% Speed to all Players",
+	"event.shroomhearth.spores_of_saturation": "Spores of Saturation",
+	"event.shroomhearth.spores_of_saturation.tooltip": "Applies one tick of Saturation to Players when they consume food",
 	"haberdasher.cannot_fill_head": "You cannot paint a head right now",
 	"haberdasher.cannot_fill_head.tooltip": "One level of experience and a player or mob head are needed to paint a head",
 	"item.shroomhearth.allay_bottle": "Bottle of Allay",
